@@ -1,321 +1,277 @@
 <!DOCTYPE html>
-<html lang="en-CA">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tourism Regina | See what there is to do in the Queen City</title>
-<meta name="description" content="Things to do, places to stay, food, events and neighbourhoods in Regina, Saskatchewan.">
-<meta name="robots" content="noindex">
-<link rel="preload" href="assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tourism Regina homepage (design concept)</title>
+<meta name="robots" content="noindex"><meta name="description" content="Homepage design concept for Tourism Regina: events, things to do, neighbourhoods, places to eat and local stories.">
+<link rel="preload" href="assets/caslon.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:RobotoV;src:url(assets/roboto.woff2) format("woff2");font-weight:100 900;font-stretch:75% 100%;font-display:swap}
 @font-face{font-family:RobotoV;src:url(assets/roboto-ext.woff2) format("woff2");font-weight:100 900;font-stretch:75% 100%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
-:root{--edge:max(var(--pad),calc((100vw - 1400px)/2 + var(--pad)));--navy:#192a54;--card:#000f63;--gold:#c4aa2f;--cyan:#3fdce8;--green:#1b5e12;--mist:#e9eef6;--ink:#1c2438;--pad:clamp(20px,4.4vw,64px);--gap:clamp(72px,9vw,132px)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font:400 17px/1.55 RobotoV,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
-img{display:block;max-width:100%}
-a{color:inherit}
-ul{list-style:none;margin:0;padding:0}
-h1,h2,h3,p{margin:0}
-h1,h2{font-stretch:75%;font-weight:800;color:var(--navy);line-height:.98;letter-spacing:-.012em;text-wrap:balance}
-h2{font-size:clamp(38px,5.2vw,72px)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1400px;margin-inline:auto;padding-inline:var(--pad)}
-.skip{position:absolute;left:-999px;background:#fff;padding:12px;z-index:99}.skip:focus{left:8px;top:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;background:var(--navy);color:#fff;font-weight:600;text-decoration:none;border:0;font-family:inherit;font-size:17px;cursor:pointer}
-.btn:hover{background:#0f1c3c}
-.btn.gold{background:var(--gold);color:#121e3f}.btn.gold:hover{background:#d5ba3a}
-.text-link{font-weight:600;color:var(--navy);text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:6px;padding-block:10px;display:inline-block}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:clamp(28px,3.6vw,48px)}
+@font-face{font-family:Caslon;src:url(assets/caslon.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Caslon;src:url(assets/caslon-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+:root{--teal:#0b3a52;--deep:#072a3d;--gold:#c4aa2f;--blue:#0aa4d6;--ink:#1c2a33;--soft:#51626d;--line:#d8dfe3;--ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(18px,4.4vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font:400 17px/1.6 RobotoV,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+img{display:block;width:100%;height:auto}a{color:inherit}ul{list-style:none;margin:0;padding:0}p{margin:0}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{margin:0;font-weight:400}
+.ic{width:1.35em;height:1.35em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.3em}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-999px;z-index:99;background:#fff;padding:12px}.skip:focus{left:8px;top:8px}
+.concept{background:var(--deep);color:#dfe9ee;font-size:13px;line-height:1.4;text-align:center;padding:7px 14px}
+.wrap{padding-inline:var(--pad);max-width:1640px;margin-inline:auto}
+h2{font:400 clamp(42px,5.6vw,86px)/1 Caslon,Georgia,serif;color:var(--teal);letter-spacing:-.01em;text-wrap:balance}
+h2 .bar,.bar{background:linear-gradient(var(--c,var(--gold)),var(--c,var(--gold))) 0 86%/100% .16em no-repeat;transition:background-size 1.1s .25s var(--ease)}
+.js h2:not(.in) .bar{background-size:0 .16em}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#14222b;font-weight:600;text-decoration:none;border:0;padding:14px 22px;position:relative;overflow:hidden;isolation:isolate;transition:color .35s}
+.btn:before{content:"";position:absolute;inset:0;background:var(--teal);transform:translateY(101%);transition:transform .45s var(--ease);z-index:-1}
+.btn:hover{color:#fff}.btn:hover:before{transform:none}
+.link{display:inline-flex;align-items:center;gap:9px;font-weight:600;text-decoration:none;color:var(--teal);background:linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat;padding-bottom:4px;transition:background-size .4s var(--ease)}
+.link:hover{background-size:0 2px}
 
-.concept{background:var(--mist);color:var(--navy);text-align:center;font-size:14.5px;padding:7px var(--pad)}
 /* header */
-.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid #d9e0ec}
-.top .wrap{display:flex;align-items:center;gap:28px;min-height:84px}
-.logo img{width:136px;height:auto}
-.nav{margin-left:auto}
-.nav>ul{display:flex;gap:clamp(12px,1.8vw,28px)}
-.nav>ul>li{position:relative}
-.nav a{text-decoration:none;font-weight:500;color:var(--navy);display:block;white-space:nowrap}
-.nav>ul>li>a{padding:30px 0 27px;border-bottom:4px solid transparent}
-.nav>ul>li:hover>a,.nav>ul>li:focus-within>a{border-color:var(--gold)}
-.sub{position:absolute;top:100%;left:-18px;min-width:240px;background:var(--navy);padding:10px 0;opacity:0;visibility:hidden}
-.nav li:hover>.sub,.nav li:focus-within>.sub{opacity:1;visibility:visible}
-.nav .sub a{color:#fff;padding:10px 18px}.nav .sub a:hover{background:var(--gold);color:#121e3f}
-.menu-btn{display:none}
-.top .btn{min-height:46px;padding:0 20px}
+.top{position:sticky;top:0;z-index:40;height:104px;margin-bottom:-104px;color:#fff;transition:background .35s,color .35s,height .35s}
+.top .wrap{height:100%;display:flex;align-items:center;gap:26px}
+.logo{position:relative;width:168px;flex:none;transition:width .35s}.logo .n{position:absolute;inset:0;opacity:0}.logo img{transition:opacity .3s}
+.nav{margin-left:auto}.nav>ul{display:flex;gap:4px}.nav li{position:relative}
+.nav>ul>li>a{display:flex;align-items:center;gap:8px;padding:12px 11px;text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap}
+.nav>ul>li>a .ic{color:var(--gold);transition:transform .35s var(--ease)}.nav>ul>li:hover>a .ic{transform:translateY(-3px) rotate(-6deg)}
+.sub{position:absolute;left:0;top:100%;background:#fff;color:var(--ink);min-width:240px;padding:10px 0;border-top:3px solid var(--gold);box-shadow:0 16px 40px #072a3d2e;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+.nav li:hover>.sub,.nav li:focus-within>.sub{opacity:1;visibility:visible;transform:none}.nav li:last-child .sub{left:auto;right:0}
+.sub a{display:block;padding:8px 20px;text-decoration:none;font-size:15.5px}.sub a:hover{background:#eef4f6}
+.icon-btn{width:46px;height:46px;border:0;background:none;display:grid;place-items:center;flex:none}
+.menu-btn{display:none;margin-left:auto}
+.top.solid{background:#fff;color:var(--teal);height:78px;box-shadow:0 1px 0 var(--line)}.top.solid .logo{width:128px}.top.solid .n{opacity:1}.top.solid .w{opacity:0}.top.solid .nav>ul>li>a .ic{color:#8e7a14}
 
-/* hero */
-.hero-text{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:end;padding-block:clamp(36px,4.6vw,64px) clamp(28px,3.4vw,46px)}
-h1{font-size:clamp(50px,8.3vw,124px);line-height:.9}
-.hero-act{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-bottom:6px}
-.view{position:relative;overflow:hidden;aspect-ratio:1242/540;background:#5fa9c6}
-.stage{position:absolute;left:0;right:0;top:-14%;aspect-ratio:1242/697}
-.stage>img{width:100%;height:100%;object-fit:cover}
-.pin{position:absolute;transform:translate(-50%,-100%);border:0;background:none;padding:0 0 2px;cursor:pointer;font:600 16px/1.2 RobotoV,Arial,sans-serif;color:#fff;display:flex;flex-direction:column;align-items:center}
-.pin b{background:var(--navy);padding:11px 15px;font-weight:600;white-space:nowrap;border-left:9px solid var(--gold)}
-.pin:hover b,.pin[aria-expanded=true] b{background:#0f1c3c}
-.pin::after{content:"";width:3px;height:clamp(22px,3.4vw,52px);background:var(--navy)}
-.note{position:absolute;right:var(--pad);top:clamp(20px,3vw,40px);width:min(360px,calc(100% - 2*var(--pad)));background:#fff;padding:22px 24px 14px}
-.note h3{font-size:22px;color:var(--navy);line-height:1.15;margin-bottom:8px;padding-right:40px}
-.note button{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:none;font-size:26px;color:var(--navy);cursor:pointer}
-.stay{background:var(--navy);color:#fff}
-.stay form{display:grid;grid-template-columns:auto 1fr 1fr 1fr auto;align-items:stretch}
-.stay h2{font-size:28px;color:#121e3f;background:var(--gold);display:flex;align-items:center;padding:0 30px;margin-left:calc(-1*var(--edge));padding-left:var(--edge)}
-.stay label{min-width:0;padding:16px 22px;font-size:15px;color:#c9d3e8;border-right:1px solid #3a4b78}
-.stay input,.stay select{display:block;width:100%;min-width:0;background:none;border:0;color:#fff;font:500 18px RobotoV,Arial,sans-serif;padding:4px 0;color-scheme:dark;min-height:32px}
-.stay option{color:#111}
-.stay .btn{background:none;min-height:0;padding-inline:36px;font-size:18px}.stay .btn:hover{background:#0f1c3c}
+/* hero film */
+.hero{position:relative;height:min(100svh,980px);min-height:600px;background:var(--deep);overflow:hidden;color:#fff;display:flex;align-items:flex-end}
+.film-bg,.film-bg img{position:absolute;inset:0;width:100%;height:100%}.film-bg img{object-fit:cover;object-position:50% 40%;animation:drift 26s linear infinite alternate}
+@keyframes drift{to{transform:scale(1.14)}}
+.film-bg iframe{position:absolute;left:50%;top:50%;width:max(100%,178svh);aspect-ratio:16/9;height:auto;border:0;transform:translate(-50%,-50%) scale(1.18);pointer-events:none;opacity:0;transition:opacity 1.4s}
+.film-bg iframe.live{opacity:1}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#04182480 0,#04182400 26%,#04182400 40%,#041824c4 100%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(34px,6vh,72px);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.lock{font-family:Caslon,Georgia,serif;line-height:.92;text-shadow:0 2px 26px #0418246b}
+.lock>span{display:block}
+.lock .a{font-size:clamp(66px,11.4vw,176px);letter-spacing:-.01em}
+.lock .b{font-style:italic;font-size:clamp(50px,7.8vw,122px);height:1.2em;line-height:1.2;position:relative;overflow:hidden;padding-left:.7em}
+.lock .b i{position:absolute;left:.7em;white-space:nowrap;transform:translateY(110%);transition:transform .8s var(--ease)}
+.lock .b i.on{transform:none}.lock .b i.out{transform:translateY(-110%)}
+.lock .c{font:700 clamp(34px,4.8vw,74px)/1 RobotoV,sans-serif;font-stretch:75%;padding-left:.2em;margin-top:.16em}
+.lock .c em{font:italic 400 1em/1 Caslon,serif;margin-right:.3em}
+.lock .c b{background:linear-gradient(var(--blue),var(--blue)) 0 62%/100% .62em no-repeat;padding:0 .35em;animation:swipe 1.1s .5s var(--ease) backwards}
+@keyframes swipe{from{background-size:0 .62em}}
+.hero-side{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.round{width:54px;height:54px;border-radius:50%;border:2px solid #fff;background:#0418244d;color:#fff;display:grid;place-items:center;transition:background .3s,color .3s}.round:hover{background:#fff;color:var(--teal)}
+.round .b{display:none}.paused .round.pz .a{display:none}.paused .round.pz .b{display:block}
+
+/* quick links */
+.quick{background:var(--teal);color:#fff;border-top:5px solid var(--gold)}
+.quick ul{display:grid;grid-template-columns:repeat(6,1fr)}
+.quick a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 8px 24px;text-decoration:none;font-weight:500;text-align:center;line-height:1.3;transition:background .3s}
+.quick .ic{width:34px;height:34px;stroke-width:1.5;color:#f0dc78}.quick a:hover{background:#ffffff14}.quick a:hover .ic{animation:hop .6s var(--ease)}
+@keyframes hop{30%{transform:translateY(-9px) rotate(-7deg)}60%{transform:translateY(2px)}}
+
+/* photo reveal */
+.ph{overflow:hidden;position:relative;background:#dfe7eb}.ph img{height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.js .ph.rv{clip-path:inset(0 0 100% 0);transition:clip-path 1.15s var(--ease)}.js .ph.rv img{transform:scale(1.22)}
+.js .ph.rv.in{clip-path:inset(0)}.js .ph.rv.in img{transform:none}
+a:hover>.ph.rv.in img,a:hover>.ph img{transform:scale(1.06)}
 
 /* events */
-.events{padding-block:var(--gap)}
-.board{display:grid;grid-template-columns:1.35fr 1.15fr .9fr .9fr;border-top:4px solid var(--navy)}
-.day{padding:18px 22px 6px;border-left:1px solid #cfd8e8;display:flex;flex-direction:column}
-.day:first-child{padding-left:0;border-left:0}.day:last-child{padding-right:0}
-.day time{display:flex;align-items:center;gap:12px;color:var(--navy)}
-.day time b{font-size:clamp(60px,6.4vw,92px);line-height:.95;font-stretch:75%;font-weight:800;letter-spacing:-.03em}
-.day time span{line-height:1.25;font-weight:500}
-.day.today header{position:relative}.day.today header::before{content:"";position:absolute;left:0;top:-22px;width:88px;height:12px;background:var(--gold)}
-.day img{width:100%;height:clamp(170px,17vw,240px);object-fit:cover;margin:14px 0 6px}
-.day li{border-bottom:1px solid #dbe2ee}.day li:last-child{border:0}
-.day li a{display:block;padding:13px 0;font-weight:500;line-height:1.35;text-decoration:none;color:var(--navy)}
-.day li a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:4px}
-.ongoing{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:0 32px;align-items:center;background:var(--mist);margin-top:36px;padding-right:28px}
-.ongoing h3{background:var(--navy);color:#fff;align-self:stretch;display:flex;align-items:center;padding:20px 26px;font-size:19px}
-.ongoing a{display:flex;align-items:center;gap:16px;padding:14px 0;font-weight:500;color:var(--navy);text-decoration:none;min-height:92px}
-.ongoing a:hover{text-decoration:underline}
-.ongoing img{width:64px;height:64px;object-fit:cover;object-position:50% 25%}
+.events{padding-block:clamp(70px,9vw,130px) clamp(50px,6vw,90px)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,3.4vw,48px)}
+.head .r{display:flex;align-items:center;gap:20px}
+.arr{border-color:var(--teal);background:none;color:var(--teal);width:48px;height:48px}.arr:hover{background:var(--teal);color:#fff}
+.rail{display:flex;gap:clamp(14px,1.6vw,26px);overflow-x:auto;scroll-snap-type:x proximity;padding:0 var(--pad) 18px;scroll-padding-left:var(--pad);scrollbar-width:none;cursor:grab}.rail::-webkit-scrollbar{display:none}.rail.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}.rail.drag a{pointer-events:none}
+.rail li{flex:0 0 clamp(230px,23vw,360px);scroll-snap-align:start}.rail a{text-decoration:none;display:block}.rail img{user-select:none;-webkit-user-drag:none}
+.rail .ph{aspect-ratio:4/5}.rail .when{display:flex;align-items:center;gap:8px;color:#74630c;font-weight:600;font-size:15.5px;margin:16px 0 4px}
+.rail h3{font:400 clamp(23px,1.9vw,29px)/1.14 Caslon,serif;color:var(--teal)}
 
-/* things to do */
-.ttd{background:var(--navy);color:#fff;position:relative}
-.ttd .wrap{padding-block:clamp(56px,6.5vw,96px);min-height:760px}
-.ttd h2{color:#fff;margin-bottom:26px;font-size:clamp(20px,1.7vw,24px);font-stretch:100%;font-weight:500;letter-spacing:0;line-height:1.3}
-.ttd li a{display:inline-block;text-decoration:none;font-size:clamp(34px,4.25vw,62px);font-stretch:75%;font-weight:800;line-height:1.02;padding:9px 0;color:#8fa1cb;letter-spacing:-.01em;max-width:46vw}
-.ttd li.on a{color:#fff}
-.ttd li.on a span{box-shadow:inset 0 -.13em 0 var(--gold)}
-.ttd li img{position:absolute;top:0;right:0;width:46%;height:100%;object-fit:cover;opacity:0;pointer-events:none}
-.ttd li.on img{opacity:1}
+/* do */
+.do{padding-bottom:clamp(70px,9vw,130px)}
+.kayak{position:relative;height:clamp(420px,62vw,820px);overflow:hidden;color:#fff}
+.kayak img{position:absolute;left:0;top:-12%;height:124%;object-fit:cover;object-position:40% 60%;will-change:transform}
+.kayak h2{position:absolute;left:var(--pad);top:clamp(28px,4vw,64px);color:#fff;font-size:clamp(60px,10vw,160px);text-shadow:0 2px 30px #0418244d;z-index:1;--c:var(--blue)}
+.collage{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(30px,3.4vw,56px) clamp(14px,1.8vw,30px);margin-top:clamp(-120px,-7vw,-40px);position:relative;z-index:2}
+.collage a{text-decoration:none;display:block}.collage .t{display:flex;align-items:center;gap:12px;font:400 clamp(24px,2.3vw,36px)/1.1 Caslon,serif;color:var(--teal);margin-top:14px}
+.collage .t .ic{width:1em;height:1em;color:#8e7a14;stroke-width:1.6;transition:transform .5s var(--ease)}.collage a:hover .t .ic{transform:scale(1.25) rotate(-8deg)}
+.collage li:nth-child(1){grid-column:1/6}.collage li:nth-child(1) .ph{aspect-ratio:4/3}
+.collage li:nth-child(2){grid-column:6/10;margin-top:clamp(60px,9vw,150px)}.collage li:nth-child(2) .ph{aspect-ratio:1}.collage li:nth-child(2) img{object-position:24% 50%}
+.collage li:nth-child(3){grid-column:10/13;margin-top:clamp(60px,9vw,150px)}.collage li:nth-child(3) .ph{aspect-ratio:3/4}
+.collage li:nth-child(4){grid-column:1/4}.collage li:nth-child(4) .ph{aspect-ratio:3/4}
+.collage li:nth-child(5){grid-column:4/10}.collage li:nth-child(5) .ph{aspect-ratio:16/9}
+.collage li:nth-child(6){grid-column:10/13}.collage li:nth-child(6) .ph{aspect-ratio:1}
+.collage li:nth-child(7){grid-column:2/7}.collage li:nth-child(7) .ph{aspect-ratio:3/2}
+.collage li:nth-child(8){grid-column:7/12;margin-top:clamp(20px,4vw,70px)}.collage li:nth-child(8) .ph{aspect-ratio:3/2}
+
+/* films */
+.films{background:var(--deep);color:#fff;padding-block:clamp(64px,8vw,120px)}
+.films h2{color:#fff;--c:var(--blue)}.films .link{color:#fff}
+.show{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,400px);gap:clamp(20px,2.6vw,44px)}
+.screen{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}.screen img,.screen iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.screen .play{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(#04182400 45%,#041824c9);color:#fff;text-align:left;display:flex;align-items:flex-end;padding:clamp(16px,2.4vw,36px);gap:18px}
+.screen .play .pl{width:clamp(58px,6vw,88px);height:clamp(58px,6vw,88px);border-radius:50%;background:var(--gold);color:var(--deep);display:grid;place-items:center;flex:none;position:relative;transition:transform .4s var(--ease)}
+.pl:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--gold);animation:ping 2.6s ease-out infinite}@keyframes ping{to{transform:scale(1.7);opacity:0}}
+.play:hover .pl{transform:scale(1.08)}.pl .ic{width:44%;height:44%;fill:currentColor}
+.play strong{font:400 clamp(22px,2.9vw,44px)/1.08 Caslon,serif;max-width:17em}
+.screen img{animation:drift 18s linear infinite alternate}
+.reel{display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.reel button{display:grid;grid-template-columns:42% 1fr;gap:14px;align-items:center;width:100%;border:0;background:none;color:#cfdde4;text-align:left;padding:0;line-height:1.3;transition:color .3s}
+.reel .ph{aspect-ratio:16/10}.reel .ph:after{content:"";position:absolute;left:0;bottom:0;height:5px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:0;transition:transform .5s var(--ease)}
+.reel button:hover,.reel [aria-current=true]{color:#fff}.reel [aria-current=true] .ph:after,.reel button:hover .ph:after{transform:none}
+.reel button:hover img{transform:scale(1.07)}
 
 /* neighbourhoods */
-.hoods{padding-block:var(--gap)}
-.strip{display:flex;height:600px;gap:6px}
-.hood{position:relative;flex:1 1 0;min-width:0;overflow:hidden;background:var(--navy);transition:flex-grow .45s cubic-bezier(.3,.7,.2,1)}
-.hood.on{flex-grow:6.4}
-.hood img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hood::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(13,24,54,.86));pointer-events:none}
-.hood button{position:absolute;inset:0;z-index:2;border:0;background:none;color:#fff;cursor:pointer;font:700 25px/1 RobotoV,Arial,sans-serif;font-stretch:75%;text-align:left}
-.hood button span{position:absolute;left:50%;bottom:24px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);white-space:nowrap}
-.hood.on button{cursor:default}
-.hood.on button span{writing-mode:initial;transform:none;left:30px;bottom:154px;font-size:clamp(36px,4vw,56px);font-weight:800}
-.hood-body{position:absolute;left:30px;right:30px;bottom:24px;height:120px;z-index:3;color:#fff;max-width:500px;visibility:hidden}
-.hood.on .hood-body{visibility:visible}
-.hood-body a{display:inline-block;padding:10px 0;font-weight:600;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:6px}
+.hood{display:grid;grid-template-columns:1.15fr 1fr}
+.stack{position:sticky;top:78px;height:calc(100vh - 78px);overflow:hidden;background:#dfe7eb}
+.stack img{position:absolute;inset:0;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transform:scale(1.12);transition:clip-path .95s var(--ease),transform 1.4s var(--ease)}.stack img.on{clip-path:inset(0);transform:none}
+.hood-l{padding:clamp(70px,9vw,140px) var(--pad) 12vh clamp(26px,5vw,96px)}
+.hood-l>h2{margin-bottom:3vh}
+.hood-l li{min-height:52vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;transition:opacity .5s}
+.js .hood-l li:not(.on){opacity:.32}
+.hood-l h3{font:400 clamp(36px,4.2vw,66px)/1.02 Caslon,serif;color:var(--teal);display:flex;gap:.3em;align-items:center}.hood-l h3 .ic{width:.72em;height:.72em;stroke-width:1.4;color:#8e7a14}
+.hood-l p{max-width:30em;margin:14px 0 18px;color:#33434d}.hood-l li .ph{display:none}
 
-/* eat */
-.eat{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);background:var(--mist)}
-.eat-pic{position:relative;min-height:640px}
-.eat-pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.eat-txt{padding:clamp(48px,6vw,92px) var(--pad) clamp(40px,5vw,72px) clamp(28px,5vw,80px);max-width:780px}
-.eat-txt p{margin:16px 0 26px;font-size:19px}
-.eat-txt li{border-top:1px solid #b9c5db}
-.eat-txt li a{display:block;padding:13px 0;font-size:21px;font-weight:500;color:var(--navy);text-decoration:none;line-height:1.3}
-.eat-txt li a:hover{background:linear-gradient(var(--gold),var(--gold)) 0 100%/72px 4px no-repeat}
-.eat-txt .btn{margin-top:26px}
+/* food */
+.food{padding-block:clamp(70px,9vw,130px);overflow:hidden;background:#fff}
+.food .head{align-items:center}.food .head p{font-size:19px;color:var(--soft);margin-top:12px}
+.belt{display:flex;width:max-content;animation:belt 70s linear infinite}.belt:hover,.belt:focus-within,.paused .belt{animation-play-state:paused}
+@keyframes belt{to{transform:translateX(-50%)}}
+.belt ul{display:flex;align-items:flex-start;gap:clamp(16px,2vw,34px);padding-right:clamp(16px,2vw,34px)}
+.belt li{flex:none;width:var(--w)}.belt li:nth-child(even){margin-top:clamp(30px,4vw,66px)}.belt .ph{aspect-ratio:var(--r)}
+.belt a{text-decoration:none;font:400 clamp(22px,1.9vw,29px)/1.15 Caslon,serif;color:var(--teal);display:block}.belt a span{display:block;margin-top:12px}
 
-/* blogs */
-.blogs{padding-block:var(--gap)}
-.people{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
-.people a{text-decoration:none;color:var(--navy);display:block}
-.people img{width:100%;aspect-ratio:3/4;object-fit:cover}
-.people h3{font-size:19px;line-height:1.28;font-weight:600;margin-top:14px;text-wrap:pretty}
-.people a:hover h3{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:4px}
+/* shop */
+.shop{display:grid;grid-template-columns:1fr 1fr;background:var(--gold)}
+.shop .pair{min-height:600px;height:100%}.shop-t{padding:clamp(50px,6vw,100px) clamp(24px,5vw,90px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px;color:#14222b}
+.shop h2{color:#14222b;--c:#ffffff8c}.shop p{max-width:32em}.shop .btn{background:var(--teal);color:#fff}.shop .btn:before{background:var(--deep)}.shop .link{color:#14222b}
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;max-width:560px}.minis .ph{aspect-ratio:3/4;transition:transform .5s var(--ease)}.minis .ph:hover{transform:translateY(-10px)}
+.acts{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}
+.card-row{display:grid;grid-template-columns:1fr minmax(0,560px);gap:clamp(30px,6vw,110px);align-items:center;padding-block:clamp(70px,9vw,130px)}
+.card-row p{margin:20px 0 26px;max-width:32em}.tilt{perspective:1100px}.tilt img{border-radius:20px;box-shadow:0 26px 50px #072a3d40;transition:transform .35s ease-out}
 
-/* card + merch */
-.offers{display:grid;grid-template-columns:1fr 1fr}
-.promo{background:var(--card);color:#fff;padding:clamp(48px,6vw,92px) clamp(28px,5vw,76px) clamp(48px,6vw,92px) var(--edge);position:relative}
-.promo::before{content:"";position:absolute;right:0;top:0;width:34%;height:26px;background:linear-gradient(90deg,var(--green) 0 7%,transparent 7% 9%,var(--cyan) 9% 16%,transparent 16% 18%,var(--gold) 18%)}
-.promo h2,.merch h2{font-size:clamp(36px,4.3vw,62px)}
-.promo h2{color:#fff}
-.promo p,.merch p{font-size:19px;margin:18px 0 26px;max-width:46ch}
-.promo img{width:min(100%,470px);margin-top:44px;border-radius:22px;outline:1px solid #3c4a9b}
-.merch{background:var(--gold);padding:clamp(48px,6vw,92px) var(--pad) clamp(48px,6vw,92px) clamp(28px,5vw,76px);color:#121e3f}
-.merch h2{color:#121e3f}
-.shots{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:44px}
-.shots img{width:100%;aspect-ratio:3/4;object-fit:cover}
-.acts{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
-.promo .text-link{color:#fff}.merch .text-link{color:#121e3f;text-decoration-color:#121e3f}
+/* news */
+.loop{position:relative;overflow:hidden;color:#fff;background:var(--deep)}.loop>img{position:absolute;left:0;top:-12%;height:124%;object-fit:cover}
+.loop .wrap{position:relative;padding-block:clamp(60px,8vw,120px)}
+.loop form{background:#fff;color:var(--ink);padding:clamp(24px,3.4vw,50px);max-width:640px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.loop h2,.loop .full{grid-column:1/-1}.loop h2{font-size:clamp(40px,4.4vw,64px)}.loop label{font-weight:500;font-size:15px}.loop input:not([type=checkbox]){display:block;width:100%;font:inherit;font-size:16px;border:0;border-bottom:2px solid #7c8e98;padding:9px 0;background:none;border-radius:0}.loop input:focus{border-color:var(--blue);outline:0}
+.fine{font-size:13.5px;line-height:1.5;color:var(--soft)}.ok{font-weight:600;color:#0b5d2e}.ok:empty{display:none}
+.land{padding-block:clamp(60px,7vw,110px)}
+.land h2{font-size:clamp(32px,3.2vw,50px);margin-bottom:16px}.land p{max-width:52em;font-size:18px}
 
-/* newsletter */
-.loop{padding-block:var(--gap)}
-.loop .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:36px clamp(40px,7vw,110px)}
-.loop h2+p{font-size:20px;margin-top:18px;max-width:34ch}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.fields label{font-weight:500;color:var(--navy);font-size:16px}
-.fields input:not([type=checkbox]){display:block;width:100%;margin-top:6px;height:52px;border:1.5px solid #7f8daa;padding:0 14px;font:400 17px RobotoV,Arial,sans-serif;color:var(--ink);background:#fff;border-radius:0}
-.full{grid-column:1/-1}
-.checks{display:flex;gap:26px;border:0;padding:0;margin:0}
-.checks legend{padding:0 0 8px;font-weight:500;color:var(--navy);font-size:16px}
-.checks label{display:flex;align-items:center;gap:10px;min-height:44px}
-.checks input{width:22px;height:22px;accent-color:var(--navy)}
-.fine{font-size:14.5px;line-height:1.5;color:#45506b}
-.ok{font-weight:600;color:var(--navy);margin:0}
+footer{background:var(--deep);color:#dbe6eb;padding-block:clamp(50px,6vw,84px) 26px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px}.foot img{width:200px}.foot h3{font:400 24px/1.2 Caslon,serif;color:#fff;margin-bottom:12px}.foot li a{display:inline-block;padding:5px 0;text-decoration:none}.foot a:hover{color:#f0dc78}
+.touch{display:flex;gap:10px;margin-top:22px}.touch a{width:50px;height:50px;border:1px solid #6e8b9a;border-radius:50%;display:grid;place-items:center;transition:.3s}.touch a:hover{background:var(--gold);color:var(--deep)}
+.base{margin-top:44px;padding-top:20px;border-top:1px solid #ffffff2b;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:15px}.base ul{display:flex;gap:20px;flex-wrap:wrap}
 
-/* land + footer */
-.land{background:var(--mist)}
-.land .wrap{padding-block:clamp(52px,6vw,84px);display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:20px 60px}
-.land h2{font-size:clamp(28px,2.7vw,38px);line-height:1.08}
-.land p{font-size:clamp(18px,1.6vw,22px);line-height:1.55;color:var(--navy);max-width:68ch}
-footer{background:var(--navy);color:#dfe6f4}
-footer .wrap{padding-block:clamp(48px,5vw,72px) 30px}
-.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px}
-.foot img{width:190px;height:auto;margin-bottom:22px}
-.foot h3{font-size:17px;color:#fff;margin-bottom:8px}
-footer a{text-decoration:none;display:inline-block;padding:7px 0}
-footer a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
-.base{border-top:1px solid #3a4b78;margin-top:40px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;font-size:15px}
-.base ul{display:flex;flex-wrap:wrap;gap:0 24px}
-
-@media(max-width:1120px){
- .menu-btn{display:flex;align-items:center;min-height:46px;margin-left:auto;padding:0 18px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:600 17px RobotoV,Arial,sans-serif;cursor:pointer}
- .top .wrap{gap:12px;min-height:76px}
- .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;max-height:calc(100dvh - 77px);overflow:auto;padding:8px var(--pad) 28px;border-bottom:4px solid var(--gold)}
- .nav.open{display:block}
- .nav>ul{display:block}
- .nav>ul>li{border-bottom:1px solid #d9e0ec;padding:8px 0}
- .nav>ul>li>a{padding:10px 0;font-size:21px;font-weight:700;border:0}
- .sub{position:static;opacity:1;visibility:visible;background:none;padding:0 0 6px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;min-width:0}
- .nav .sub a{color:var(--navy);padding:10px 0;white-space:normal;font-weight:400}.nav .sub a:hover{background:none;color:var(--navy);text-decoration:underline}
- .board{grid-template-columns:1fr 1fr;row-gap:34px}
- .day:nth-child(3){padding-left:0;border-left:0}.day:nth-child(2){padding-right:0}
- .day img{height:220px}
- .ongoing{grid-template-columns:1fr 1fr 1fr;padding:0 20px 8px;gap:0 20px}.ongoing h3{grid-column:1/-1;margin-inline:-20px;padding-block:14px}
- .people{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scroll-padding-inline:var(--pad);padding-bottom:16px}
- .people li{flex:0 0 min(270px,70vw);scroll-snap-align:start}
- .stay form{grid-template-columns:1fr 1fr 1fr auto}.stay h2{grid-column:1/-1;margin-right:calc(-1*var(--pad));min-height:56px}
- .stay label:first-of-type{padding-left:0}
-}
-@media(max-width:820px){
- .hero-text{grid-template-columns:1fr}
- .hero-act{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 24px}
- .view{aspect-ratio:auto;height:min(118vw,560px)}
- .stage{height:112%;width:auto;aspect-ratio:1242/697;right:auto;left:50%;top:-10%;transform:translateX(-52%)}
- .note{top:auto;bottom:0;right:0;width:100%;padding:18px var(--pad) 10px}
- .stay form{grid-template-columns:1fr 1fr}
- .stay label{padding:14px 0;border-right:0;border-bottom:1px solid #3a4b78}
- .stay label:nth-of-type(2){padding-left:18px;border-left:1px solid #3a4b78}
- .stay label:nth-of-type(3){grid-column:1/-1}
- .stay .btn{grid-column:1/-1;min-height:58px;margin-inline:calc(-1*var(--pad))}
- .ttd .wrap{min-height:0}
- .ttd ul{display:grid;grid-template-columns:1fr 1fr;gap:22px 14px}
- .ttd li:last-child{grid-column:1/-1}
- .ttd li a,.ttd li.on a{display:block;max-width:none;font-size:25px;line-height:1.08;color:#fff;padding:0}
- .ttd li.on a span{box-shadow:none}
- .ttd li img{position:static;width:100%;height:auto;aspect-ratio:4/3;opacity:1;margin-bottom:10px}
- .ttd li:last-child img{aspect-ratio:2/1}
- .strip{flex-direction:column;height:auto}
- .hood{flex:none;height:78px;transition:height .4s cubic-bezier(.3,.7,.2,1)}.hood.on{height:390px}
- .hood button span{writing-mode:initial;transform:none;left:20px;bottom:26px;font-size:26px}
- .hood::after{background:linear-gradient(rgba(13,24,54,.35),rgba(13,24,54,.72))}.hood.on::after{background:linear-gradient(transparent 25%,rgba(13,24,54,.9))}
- .hood.on button span{left:20px;bottom:172px;font-size:40px}
- .hood-body{left:20px;right:20px;bottom:16px;height:146px}
- .eat{grid-template-columns:1fr}.eat-pic{min-height:0;aspect-ratio:3/2}.eat-txt{padding-inline:var(--pad)}
- .offers{grid-template-columns:1fr}.promo,.merch{padding-inline:var(--pad)}
- .loop .wrap,.land .wrap{grid-template-columns:1fr}
- .foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}
-}
-@media(max-width:560px){
- .top .btn{display:none}
- .logo img{width:118px}
- .board{grid-template-columns:1fr;row-gap:30px}
- .day,.day:first-child,.day:last-child{padding:0;border:0}
- .day.today{padding-top:18px}
- .day+.day{border-top:1px solid #b9c5db;padding-top:18px}
- .day.today header::before{top:-18px}
- .ongoing{grid-template-columns:1fr}.ongoing li+li{border-top:1px solid #cfd8e8}
- .ongoing a{min-height:84px;padding:10px 0}
- .fields{grid-template-columns:1fr}
- .pin b{padding:9px 11px;font-size:15px}
- .base{flex-direction:column}
-}
-@media(max-width:360px){.stay label,.stay label:nth-of-type(2){grid-column:1/-1;padding-left:0;border-left:0}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
-</head>
-<body>
+@media(max-width:1180px){
+.menu-btn{display:grid}.menu-btn .b{display:none}.menu-btn[aria-expanded=true] .a{display:none}.menu-btn[aria-expanded=true] .b{display:block}
+.nav{position:fixed;inset:0;top:var(--nt,78px);background:#fff;color:var(--teal);overflow:auto;padding:10px var(--pad) 60px;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .5s var(--ease),visibility .5s}.nav.open{clip-path:inset(0);visibility:visible}
+.nav>ul{display:block}.nav>ul>li{border-bottom:1px solid var(--line);padding:8px 0}.nav>ul>li>a{font:400 32px/1.2 Caslon,serif;padding:10px 0;gap:14px}.nav>ul>li>a .ic{color:#8e7a14;width:.8em;height:.8em}
+.sub{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding:0 0 8px 40px;display:grid;grid-template-columns:1fr 1fr}.sub a{padding:7px 6px 7px 0}}
+@media(max-width:900px){
+.top{height:84px;margin-bottom:-84px}.logo{width:138px}
+.quick ul{grid-template-columns:repeat(3,1fr)}.quick a{padding:20px 6px;font-size:15px}.quick li:nth-child(n+4){border-top:1px solid #ffffff26}
+.show{grid-template-columns:minmax(0,1fr)}.reel{flex-direction:row;overflow-x:auto;justify-content:flex-start;margin-right:calc(var(--pad)*-1);padding-bottom:8px}.reel button{flex:0 0 190px;grid-template-columns:1fr;gap:8px;align-content:start;align-items:start}
+.hood{display:block}.stack{display:none}.hood-l{padding:70px var(--pad) 10px}.hood-l li{min-height:0;margin-bottom:46px}.js .hood-l li:not(.on){opacity:1}.hood-l li .ph{display:block;width:100%;aspect-ratio:4/3;margin-bottom:18px}
+.shop,.card-row{grid-template-columns:minmax(0,1fr)}.shop .pair{min-height:0;aspect-ratio:1/1.05}
+.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
+@media(max-width:640px){
+.hero{height:88svh;min-height:540px}.hero-side .btn{display:none}
+.lock .a{font-size:21vw}.lock .b{font-size:15.5vw;padding-left:.2em}.lock .b i{left:.2em}.lock .c{font-size:10.5vw}
+.hero .wrap{gap:0}.hero-side{position:absolute;right:var(--pad);bottom:calc(100% + 8px)}
+.collage{grid-template-columns:1fr 1fr;margin-top:26px;gap:30px 14px}.collage li:nth-child(n){grid-column:auto;margin-top:0}.collage li:nth-child(1),.collage li:nth-child(5),.collage li:nth-child(8){grid-column:1/-1}.collage li:nth-child(n+2):nth-child(-n+4) .ph,.collage li:nth-child(6) .ph,.collage li:nth-child(7) .ph{aspect-ratio:4/5}
+.collage .t{font-size:23px;gap:9px}.collage li:nth-child(4){grid-column:1/-1}.collage li:nth-child(4) .ph{aspect-ratio:4/3!important}
+.rail li{flex-basis:70vw}.loop form{grid-template-columns:minmax(0,1fr)}.screen{margin-inline:calc(var(--pad)*-1)}.play .pl{width:52px!important;height:52px!important}
+.head .r{width:100%;justify-content:space-between}}
+.paused *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.belt{width:auto;overflow-x:auto}.belt ul+ul{display:none}}
+</style></head>
+<body><script>document.documentElement.classList.add('js')</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-baby" viewBox="0 0 24 24"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /> <path d="M15 12h.01" /> <path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /> <path d="M9 12h.01" /></symbol><symbol id="i-bed-double" viewBox="0 0 24 24"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" /> <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" /> <path d="M12 4v6" /> <path d="M2 18h20" /></symbol><symbol id="i-beer" viewBox="0 0 24 24"><path d="M17 11h1a3 3 0 0 1 0 6h-1" /> <path d="M9 12v6" /> <path d="M13 12v6" /> <path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" /></symbol><symbol id="i-bird" viewBox="0 0 24 24"><path d="M16 7h.01" /> <path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20" /> <path d="m20 7 2 .5-2 .5" /> <path d="M10 18v3" /> <path d="M14 17.75V21" /> <path d="M7 18a6 6 0 0 0 3.84-10.61" /></symbol><symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></symbol><symbol id="i-building-2" viewBox="0 0 24 24"><path d="M10 12h4" /> <path d="M10 8h4" /> <path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /> <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></symbol><symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="M8 13h.01" /> <path d="M12 13h.01" /> <path d="M16 13h.01" /> <path d="M8 17h.01" /> <path d="M12 17h.01" /> <path d="M16 17h.01" /></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="i-cloud-sun" viewBox="0 0 24 24"><path d="M12 2v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="M20 12h2" /> <path d="m19.07 4.93-1.41 1.41" /> <path d="M15.947 12.65a4 4 0 0 0-5.925-4.128" /> <path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6" /></symbol><symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2" /> <path d="M14 2v2" /> <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /> <path d="M6 2v2" /></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></symbol><symbol id="i-credit-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2" /> <line x1="2" x2="22" y1="10" y2="10" /> <path d="M6 14h2" /></symbol><symbol id="i-flower-2" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" /> <circle cx="12" cy="8" r="2" /> <path d="M12 10v12" /> <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" /> <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" /></symbol><symbol id="i-footprints" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0" /> <path d="M16 17h4" /> <path d="M4 13h4" /></symbol><symbol id="i-gift" viewBox="0 0 24 24"><path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol><symbol id="i-martini" viewBox="0 0 24 24"><path d="M12 12 4.207 4.207A.707.707 0 0 1 4.707 3h14.586a.707.707 0 0 1 .5 1.207z" /> <path d="M12 12v10" /> <path d="M7 22h10" /></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-moon-star" viewBox="0 0 24 24"><path d="M18 5h4" /> <path d="M20 3v4" /> <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19" /> <circle cx="18" cy="16" r="3" /> <circle cx="6" cy="19" r="3" /></symbol><symbol id="i-party-popper" viewBox="0 0 24 24"><path d="M10 2.015a3 3 0 0 1 .836 3.216" /> <path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /> <path d="M15 2h.01" /> <path d="M21 16h.01" /> <path d="M22 11.764a3 3 0 0 0-4.246.247" /> <path d="M22 7h.01" /> <path d="M3.828 15.828 8.13 20.13" /> <path d="m5.46 11.462 7.001 7" /> <path d="M6 3h.01" /> <path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></symbol><symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" /> <rect x="5" y="3" width="5" height="18" rx="1" /></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-shopping-bag" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0" /> <path d="M3.103 6.034h17.794" /> <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" /></symbol><symbol id="i-signpost" viewBox="0 0 24 24"><path d="M12 13v8" /> <path d="M12 3v3" /> <path d="M2.354 10.354a1.207 1.207 0 0 1 0-1.708l2.06-2.06A2 2 0 0 1 5.828 6h12.344a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H5.828a2 2 0 0 1-1.414-.586z" /></symbol><symbol id="i-snowflake" viewBox="0 0 24 24"><path d="m10 20-1.25-2.5L6 18" /> <path d="M10 4 8.75 6.5 6 6" /> <path d="m14 20 1.25-2.5L18 18" /> <path d="m14 4 1.25 2.5L18 6" /> <path d="m17 21-3-6h-4" /> <path d="m17 3-3 6 1.5 3" /> <path d="M2 12h6.5L10 9" /> <path d="m20 10-1.5 2 1.5 2" /> <path d="M22 12h-6.5L14 15" /> <path d="m4 10 1.5 2L4 14" /> <path d="m7 21 3-6-1.5-3" /> <path d="m7 3 3 6h4" /></symbol><symbol id="i-store" viewBox="0 0 24 24"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" /> <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" /> <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-theater" viewBox="0 0 24 24"><path d="M2 10s3-3 3-8" /> <path d="M22 10s-3-3-3-8" /> <path d="M10 2c0 4.4-3.6 8-8 8" /> <path d="M14 2c0 4.4 3.6 8 8 8" /> <path d="M2 10s2 2 2 5" /> <path d="M22 10s-2 2-2 5" /> <path d="M8 15h8" /> <path d="M2 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1" /> <path d="M14 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1" /></symbol><symbol id="i-trees" viewBox="0 0 24 24"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" /> <path d="M7 16v6" /> <path d="M13 19v3" /> <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /> <path d="M7 2v20" /> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" /></symbol><symbol id="i-warehouse" viewBox="0 0 24 24"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" /> <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" /> <path d="M6 13h12" /> <path d="M6 17h12" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol></svg>
 <a class="skip" href="#main">Skip to content</a>
 <p class="concept">Design concept. This is not the official <a href="https://tourismregina.com/">Tourism Regina</a> website.</p>
 <header class="top"><div class="wrap">
-<a class="logo" href="#main"><img src="assets/logo-navy.png" width="640" height="264" alt="Tourism Regina"></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav class="nav" id="nav" aria-label="Main"><ul><li><a href="https://tourismregina.com/things-to-do/">Things to Do</a><ul class="sub"><li><a href="https://tourismregina.com/things-to-do/arts-entertainment/">Arts &amp; Entertainment</a></li><li><a href="https://tourismregina.com/things-to-do/family-activities/">Family Activities</a></li><li><a href="https://tourismregina.com/things-to-do/attractions/">Attractions</a></li><li><a href="https://tourismregina.com/things-to-do/shopping/">Shopping</a></li><li><a href="https://tourismregina.com/things-to-do/sports/">Sports</a></li><li><a href="https://tourismregina.com/things-to-do/breweries-distilleries/">Craft Breweries &amp; Distilleries</a></li><li><a href="https://tourismregina.com/things-to-do/dining/">Dining</a></li></ul></li><li><a href="https://stayinregina.com/">Places to Stay</a><ul class="sub"><li><a href="https://stayinregina.com/">Hotels</a></li><li><a href="https://www.tourismsaskatchewan.com/things-to-do/camping">Campgrounds</a></li></ul></li><li><a href="https://tourismregina.com/eat-drink/">Eat + Drink</a></li><li><a href="https://tourismregina.com/events/">Event Calendar</a><ul class="sub"><li><a href="https://tourismregina.com/events/">Event Calendar</a></li><li><a href="https://tourismregina.com/events/annual/">Annual Event Listing</a></li><li><a href="https://tourismregina.com/events/post-an-event/">Add Event</a></li></ul></li><li><a href="https://tourismregina.com/explore/">Plan Your Trip</a><ul class="sub"><li><a href="https://tourismregina.com/explore/">Neighbourhoods</a></li><li><a href="https://tourismregina.com/navigating/">Navigating Regina</a></li><li><a href="https://tourismregina.com/regina-promo-card/">Regina Promo Card</a></li><li><a href="https://tourismregina.com/tours/">Tours</a></li><li><a href="https://tourismregina.com/merchandise/">Merchandise</a></li></ul></li></ul></nav>
-<a class="btn" href="#loop">Subscribe</a>
+<a class="logo" href="#main"><img class="w" src="assets/logo-white.png" width="640" height="264" alt="Tourism Regina"><img class="n" src="assets/logo-navy.png" width="640" height="264" alt=""></a>
+<button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ic a"><use href="#i-menu"/></svg><svg class="ic b"><use href="#i-x"/></svg></button>
+<nav class="nav" id="nav" aria-label="Main"><ul><li><a href="https://tourismregina.com/things-to-do/"><svg class="ic" aria-hidden="true"><use href="#i-signpost"/></svg>Things to Do</a><ul class="sub"><li><a href="https://tourismregina.com/things-to-do/arts-entertainment/">Arts &amp; Entertainment</a></li><li><a href="https://tourismregina.com/things-to-do/family-activities/">Family Activities</a></li><li><a href="https://tourismregina.com/things-to-do/attractions/">Attractions</a></li><li><a href="https://tourismregina.com/things-to-do/shopping/">Shopping</a></li><li><a href="https://tourismregina.com/things-to-do/sports/">Sports</a></li><li><a href="https://tourismregina.com/things-to-do/breweries-distilleries/">Craft Breweries &amp; Distilleries</a></li><li><a href="https://tourismregina.com/things-to-do/dining/">Dining</a></li></ul></li><li><a href="https://stayinregina.com/"><svg class="ic" aria-hidden="true"><use href="#i-bed-double"/></svg>Places to Stay</a><ul class="sub"><li><a href="https://stayinregina.com/">Hotels</a></li><li><a href="https://www.tourismsaskatchewan.com/things-to-do/camping">Campgrounds</a></li></ul></li><li><a href="https://tourismregina.com/eat-drink/"><svg class="ic" aria-hidden="true"><use href="#i-utensils"/></svg>Eat + Drink</a></li><li><a href="https://tourismregina.com/events/"><svg class="ic" aria-hidden="true"><use href="#i-calendar-days"/></svg>Event Calendar</a><ul class="sub"><li><a href="https://tourismregina.com/events/">Event Calendar</a></li><li><a href="https://tourismregina.com/events/annual/">Annual Event Listing</a></li><li><a href="https://tourismregina.com/events/post-an-event/">Add Event</a></li></ul></li><li><a href="https://tourismregina.com/explore/"><svg class="ic" aria-hidden="true"><use href="#i-map-pin"/></svg>Plan Your Trip</a><ul class="sub"><li><a href="https://tourismregina.com/explore/">Neighbourhoods</a></li><li><a href="https://tourismregina.com/navigating/">Navigating Regina</a></li><li><a href="https://tourismregina.com/regina-promo-card/">Regina Promo Card</a></li><li><a href="https://tourismregina.com/tours/">Tours</a></li><li><a href="https://tourismregina.com/merchandise/">Merchandise</a></li></ul></li></ul></nav>
 </div></header>
-
 <main id="main">
-<section aria-label="Welcome">
-<div class="wrap hero-text"><h1>See what there is to do in the Queen City</h1>
-<div class="hero-act"><a class="btn gold" href="#todo">Things to do</a><a class="text-link" href="#events">See upcoming events</a></div></div>
-<div class="view"><div class="stage"><img src="assets/wascana-aerial.jpg" alt="Aerial view of Wascana Lake and the Saskatchewan Legislative Building surrounded by trees" fetchpriority="high">
-<button class="pin" style="left:50%;top:37%" type="button" aria-expanded="false" data-t="Legislative Building" data-d="Home of the provincial legislature, with guided tours." data-u="https://tourismregina.com/attraction/legislative-building/"><b>Legislative Building</b></button>
-<button class="pin" style="left:63%;top:72%" type="button" aria-expanded="false" data-t="Wascana Centre" data-d="A large urban park with a 120-hectare lake and walking trails." data-u="https://tourismregina.com/attraction/wascana-centre/"><b>Wascana Centre</b></button></div>
-<div class="note" hidden><button type="button" aria-label="Close">×</button><h3></h3><p></p><a class="text-link" href="#">Plan a visit</a></div></div>
-<div class="stay"><div class="wrap"><form action="https://stayinregina.com/" target="_blank"><h2>Book your stay</h2>
-<label>Check-in<input type="date"></label><label>Check-out<input type="date"></label><label>Lodging type<select><option>All lodging</option><option>Hotel</option></select></label><button class="btn">Search</button></form></div></div>
-</section>
+<section class="hero"><div class="film-bg"><img src="assets/wascana-aerial.jpg" alt="Wascana Lake and the Saskatchewan Legislative Building from the air" fetchpriority="high"></div>
+<div class="wrap"><h1 class="lock"><span class="sr">Discover Regina</span><span class="a" aria-hidden="true">DISCOVER</span><span class="b" aria-hidden="true"><i class="on">Dining</i><i>Sports</i><i>Shopping</i><i>Attractions</i><i>Craft Breweries</i></span><span class="c" aria-hidden="true"><em>in</em><b>REGINA</b></span></h1>
+<div class="hero-side"><button class="round pz" type="button" aria-label="Pause motion"><svg class="ic a"><use href="#i-pause"/></svg><svg class="ic b"><use href="#i-play"/></svg></button><a class="btn" href="https://stayinregina.com/"><svg class="ic"><use href="#i-bed-double"/></svg>Book your stay</a></div></div></section>
+<nav class="quick" aria-label="Quick links"><ul class="wrap"><li><a href="https://stayinregina.com/"><svg class="ic" aria-hidden="true"><use href="#i-bed-double"/></svg>Places to stay</a></li><li><a href="https://tourismregina.com/things-to-do/attractions/"><svg class="ic" aria-hidden="true"><use href="#i-landmark"/></svg>Attractions</a></li><li><a href="https://tourismregina.com/events/annual/"><svg class="ic" aria-hidden="true"><use href="#i-party-popper"/></svg>Annual events</a></li><li><a href="https://forecast7.com/en/50d45n104d62/regina/"><svg class="ic" aria-hidden="true"><use href="#i-cloud-sun"/></svg>Regina weather</a></li><li><a href="https://tourismregina.com/navigating/"><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg>Navigating Regina</a></li><li><a href="https://tourismregina.com/contact/"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Contact us</a></li></ul></nav>
 
-<section class="events" id="events"><div class="wrap">
-<div class="head"><h2>Upcoming events &amp; activities in Regina</h2><a class="text-link" href="https://tourismregina.com/events/">View full event calendar</a></div>
-<div class="board"><article class="day" data-date="2026-12-31"><header><time datetime="2026-12-31"><b>31</b><span>Thu<br>December</span></time></header><img src="assets/ev-science.jpg" alt="Child touching a plasma globe at the Saskatchewan Science Centre" loading="lazy"><ul><li><a href="https://tourismregina.com/calendar/noon-years-eve/">Noon Year’s Eve</a></li><li><a href="https://tourismregina.com/calendar/a-speakeasy-affair-hotel-saskatchewan/">A Speakeasy Affair: Hotel Saskatchewan</a></li><li><a href="https://tourismregina.com/calendar/new-years-eve-restless-texas/">New Years Eve: Restless Texas</a></li><li><a href="https://tourismregina.com/calendar/dangerous-cheese-nye/">Dangerous Cheese NYE</a></li></ul></article><article class="day" data-date="2027-01-01"><header><time datetime="2027-01-01"><b>1</b><span>Fri<br>January</span></time></header><img src="assets/ev-pats.jpg" alt="Young Regina Pats fan at the glass" loading="lazy"><ul><li><a href="https://tourismregina.com/calendar/regina-pats-vs-raiders-2/">Regina Pats vs. Prince Albert Raiders</a></li><li><a href="https://tourismregina.com/calendar/lieutenant-governors-new-years-day-levee/">Lieutenant Governor’s New Year’s Day Levée</a></li><li><a href="https://tourismregina.com/calendar/new-years-day-brunch-buffet-hotel-saskatchewan/">New Years Day Brunch Buffet: Hotel Saskatchewan</a></li></ul></article><article class="day" data-date="2027-01-02"><header><time datetime="2027-01-02"><b>2</b><span>Sat<br>January</span></time></header><img src="assets/ev-birds.jpg" alt="Chickadee on a winter branch" loading="lazy"><ul><li><a href="https://tourismregina.com/calendar/nature-saskatchewan-christmas-bird-count-for-kids/">Nature Saskatchewan Christmas Bird Count for Kids</a></li></ul></article><article class="day" data-date="2027-01-03"><header><time datetime="2027-01-03"><b>3</b><span>Sun<br>January</span></time></header><img src="assets/ev-yoga.jpg" alt="Yoga among flowers" loading="lazy"><ul><li><a href="https://tourismregina.com/calendar/restorative-yoga-regina-floral-conservatory-823-524/">Restorative Yoga: Regina Floral Conservatory</a></li></ul></article></div>
-<div class="ongoing"><h3>Also on now</h3><a href="https://tourismregina.com/calendar/free-skating/"><img src="assets/ev-skating.jpg" alt="" loading="lazy">Free Skating</a><a href="https://tourismregina.com/calendar/sparkle-tour/"><img src="assets/ev-sparkle.jpg" alt="" loading="lazy">Sparkle Tour</a><a href="https://tourismregina.com/calendar/attraction-holiday-hours/"><img src="assets/legislature.jpg" alt="" loading="lazy">Attraction Holiday Hours</a></div>
-</div></section>
+<section class="events" id="events"><div class="wrap"><div class="head"><h2>Upcoming <span class="bar">events</span></h2><div class="r"><a class="link" href="https://tourismregina.com/events/"><svg class="ic"><use href="#i-calendar-days"/></svg>Full event calendar</a><span style="display:flex;gap:8px"><button class="round arr" data-d="-1" type="button" aria-label="Previous events"><svg class="ic"><use href="#i-chevron-left"/></svg></button><button class="round arr" data-d="1" type="button" aria-label="More events"><svg class="ic"><use href="#i-chevron-right"/></svg></button></span></div></div></div>
+<ul class="rail" tabindex="0" aria-label="Upcoming events"><li><a href="https://tourismregina.com/calendar/noon-years-eve/" draggable="false"><div class="ph rv"><img src="assets/ev-science.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>New Year’s Eve</p><h3>Noon Year’s Eve</h3></a></li><li><a href="https://tourismregina.com/calendar/a-speakeasy-affair-hotel-saskatchewan/" draggable="false"><div class="ph rv"><img src="assets/ev-speakeasy.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-martini"/></svg>New Year’s Eve</p><h3>A Speakeasy Affair: Hotel Saskatchewan</h3></a></li><li><a href="https://tourismregina.com/calendar/dangerous-cheese-nye/" draggable="false"><div class="ph rv"><img src="assets/ev-cheese.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg>New Year’s Eve</p><h3>Dangerous Cheese NYE</h3></a></li><li><a href="https://tourismregina.com/calendar/new-years-eve-restless-texas/" draggable="false"><div class="ph rv"><img src="assets/ev-texas.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg>New Year’s Eve</p><h3>Restless Texas</h3></a></li><li><a href="https://tourismregina.com/calendar/regina-pats-vs-raiders-2/" draggable="false"><div class="ph rv"><img src="assets/ev-pats.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg>New Year’s Day</p><h3>Regina Pats vs. Prince Albert Raiders</h3></a></li><li><a href="https://tourismregina.com/calendar/nature-saskatchewan-christmas-bird-count-for-kids/" draggable="false"><div class="ph rv"><img src="assets/ev-birds.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-bird"/></svg>Saturday</p><h3>Christmas Bird Count for Kids</h3></a></li><li><a href="https://tourismregina.com/calendar/restorative-yoga-regina-floral-conservatory-823-524/" draggable="false"><div class="ph rv"><img src="assets/ev-yoga.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-flower-2"/></svg>Sunday</p><h3>Restorative Yoga: Regina Floral Conservatory</h3></a></li><li><a href="https://tourismregina.com/calendar/free-skating/" draggable="false"><div class="ph rv"><img src="assets/ev-skating.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-snowflake"/></svg>On now</p><h3>Free Skating</h3></a></li><li><a href="https://tourismregina.com/calendar/sparkle-tour/" draggable="false"><div class="ph rv"><img src="assets/ev-sparkle.jpg" alt="" loading="lazy"></div><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-moon-star"/></svg>On now</p><h3>Sparkle Tour</h3></a></li></ul></section>
 
-<section class="ttd" id="todo"><div class="wrap"><h2>Things to do</h2><ul><li class=on><a href="https://tourismregina.com/things-to-do/arts-entertainment/"><img src="assets/globe.jpg" alt="Globe Theatre building downtown at dusk" loading="lazy"><span>Arts &amp; Entertainment</span></a></li><li><a href="https://tourismregina.com/things-to-do/family-activities/"><img src="assets/scotty.jpg" alt="T. rex skeleton at the Royal Saskatchewan Museum" loading="lazy"><span>Family Activities</span></a></li><li><a href="https://tourismregina.com/things-to-do/attractions/"><img src="assets/rcmp.jpg" alt="RCMP riders on horseback in red serge" loading="lazy"><span>Attractions</span></a></li><li><a href="https://tourismregina.com/things-to-do/shopping/"><img src="assets/tee-skyline.jpg" alt="Navy shirt with the Regina skyline" loading="lazy"><span>Shopping</span></a></li><li><a href="https://tourismregina.com/things-to-do/sports/"><img src="assets/mosaic.jpg" alt="Mosaic Stadium full of green jerseys at sunset" loading="lazy"><span>Sports</span></a></li><li><a href="https://tourismregina.com/things-to-do/breweries-distilleries/"><img src="assets/brewery.jpg" alt="Pouring a pint at Rebellion Brewing" loading="lazy"><span>Craft Breweries &amp; Distilleries</span></a></li><li><a href="https://tourismregina.com/things-to-do/dining/"><img src="assets/family.jpg" alt="Family and their dog sharing a patio table" loading="lazy"><span>Dining</span></a></li></ul></div></section>
+<section class="do" id="todo"><div class="kayak"><img data-px src="assets/kayak.jpg" alt="Paddling a kayak on Wascana Lake with the Legislative Building behind" loading="lazy"><h2>Things <span class="bar">to do</span></h2></div>
+<div class="wrap"><ul class="collage"><li><a href="https://tourismregina.com/things-to-do/attractions/"><div class="ph rv"><img src="assets/rcmp.jpg" alt="RCMP riders in red serge" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-landmark"/></svg>Attractions</span></a></li><li><a href="https://tourismregina.com/things-to-do/family-activities/"><div class="ph rv"><img src="assets/science-kids.jpg" alt="Children with their hair on end at the Saskatchewan Science Centre" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-baby"/></svg>Family Activities</span></a></li><li><a href="https://tourismregina.com/things-to-do/arts-entertainment/"><div class="ph rv"><img src="assets/globe.jpg" alt="Globe Theatre at dusk" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-theater"/></svg>Arts &amp; Entertainment</span></a></li><li><a href="https://tourismregina.com/things-to-do/shopping/"><div class="ph rv"><img src="assets/tee-skyline.jpg" alt="Navy shirt with the Regina skyline" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-shopping-bag"/></svg>Shopping</span></a></li><li><a href="https://tourismregina.com/things-to-do/sports/"><div class="ph rv"><img src="assets/mosaic.jpg" alt="Mosaic Stadium full of green jerseys" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg>Sports</span></a></li><li><a href="https://tourismregina.com/things-to-do/breweries-distilleries/"><div class="ph rv"><img src="assets/brewery.jpg" alt="Pouring a pint" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-beer"/></svg>Craft Breweries &amp; Distilleries</span></a></li><li><a href="https://tourismregina.com/things-to-do/dining/"><div class="ph rv"><img src="assets/tavern.jpg" alt="Friends sharing a beer at a tavern" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-utensils"/></svg>Dining</span></a></li><li><a href="https://tourismregina.com/tours/"><div class="ph rv"><img src="assets/cyclist.jpg" alt="Mountain biking the Wascana Valley Trails" loading="lazy"></div><span class="t"><svg class="ic" aria-hidden="true"><use href="#i-footprints"/></svg>Tours</span></a></li></ul></div></section>
 
-<section class="hoods"><div class="wrap"><div class="head"><h2>Neighbourhoods</h2><a class="text-link" href="https://tourismregina.com/navigating/">Navigating Regina</a></div><ul class="strip"><li class="hood on"><img src="assets/legislature.jpg" alt="" loading="lazy"><button type="button" aria-expanded="true" aria-controls="h0"><span>Wascana Centre</span></button><div class="hood-body" id="h0"><p>A landscaped park around a 120-hectare lake, with paved and natural paths and a marsh conservation area.</p><a href="https://tourismregina.com/explore/wascana/">Explore Wascana Centre</a></div></li><li class="hood"><img src="assets/globe.jpg" alt="" loading="lazy"><button type="button" aria-expanded="false" aria-controls="h1"><span>Downtown</span></button><div class="hood-body" id="h1"><p>Shops, services, theatres and restaurants, plus southern Saskatchewan’s largest shopping mall.</p><a href="https://tourismregina.com/explore/downtown-2-2/">Explore Downtown</a></div></li><li class="hood"><img src="assets/cathedral.jpg" alt="" loading="lazy"><button type="button" aria-expanded="false" aria-controls="h2"><span>Cathedral Village</span></button><div class="hood-body" id="h2"><p>A walkable neighbourhood near downtown, centred on 13th Avenue.</p><a href="https://tourismregina.com/explore/cathedral/">Explore Cathedral Village</a></div></li><li class="hood"><img src="assets/warehouse.jpg" alt="" loading="lazy"><button type="button" aria-expanded="false" aria-controls="h3"><span>Warehouse District</span></button><div class="hood-body" id="h3"><p>More than 80 blocks of mostly local, independent shops, and the Dewdney Avenue nightlife strip.</p><a href="https://tourismregina.com/explore/warehouse/">Explore Warehouse District</a></div></li><li class="hood"><img src="assets/north.jpg" alt="" loading="lazy"><button type="button" aria-expanded="false" aria-controls="h4"><span>North Regina</span></button><div class="hood-body" id="h4"><p>Home to the RCMP Heritage Centre, Government House and the Floral Conservatory.</p><a href="https://tourismregina.com/explore/north-regina/">Explore North Regina</a></div></li><li class="hood"><img src="assets/cafe.jpg" alt="" loading="lazy"><button type="button" aria-expanded="false" aria-controls="h5"><span>South Regina</span></button><div class="hood-body" id="h5"><p>Boutique shopping, family activities and dining at a relaxed pace.</p><a href="https://tourismregina.com/explore/south-regina/">Explore South Regina</a></div></li><li class="hood"><img src="assets/east.jpg" alt="" loading="lazy"><button type="button" aria-expanded="false" aria-controls="h6"><span>East Regina</span></button><div class="hood-body" id="h6"><p>A day of shopping, dining and entertainment.</p><a href="https://tourismregina.com/explore/east-regina/">Explore East Regina</a></div></li></ul></div></section>
+<section class="films"><div class="wrap"><div class="head"><h2>Regina, told by <span class="bar">locals</span></h2><a class="link" href="https://tourismregina.com/posts/"><svg class="ic"><use href="#i-book-open"/></svg>Read the stories</a></div>
+<div class="show"><div class="screen"></div><div class="reel"><button type="button" data-v="dctxGu0fKCY" data-t="Meet the Warehouse District"><span class="ph"><img src="assets/p-warehouse.jpg" alt="" loading="lazy"></span><span>Meet the Warehouse District</span></button><button type="button" data-v="La1SMZ48EjE" data-t="Discover holiday shopping in Regina"><span class="ph"><img src="assets/p-shopping.jpg" alt="" loading="lazy"></span><span>Discover holiday shopping in Regina</span></button><button type="button" data-v="Jj1zoGwv8E8" data-t="Discover Regina’s passion for sport"><span class="ph"><img src="assets/p-sport.jpg" alt="" loading="lazy"></span><span>Discover Regina’s passion for sport</span></button><button type="button" data-v="TdFuznC8KbY" data-t="Meet downtown Regina"><span class="ph"><img src="assets/p-downtown.jpg" alt="" loading="lazy"></span><span>Meet downtown Regina</span></button><button type="button" data-v="5jXRQ3B4vTA" data-t="What makes Cathedral Village special?"><span class="ph"><img src="assets/p-cathedral.jpg" alt="" loading="lazy"></span><span>What makes Cathedral Village special?</span></button></div></div></div></section>
 
-<section class="eat"><div class="eat-pic"><img src="assets/burger.jpg" alt="Burger with bacon and cheese beside a pile of fries" loading="lazy"></div>
-<div class="eat-txt"><h2>Eat + Drink</h2><p>Restaurants, bars and food in Regina.</p><ul><li><a href="https://tourismregina.com/regina-famous-food/">“Regina Famous” Food</a></li><li><a href="https://tourismregina.com/top-10-burgers-in-regina/">Top 10 Burgers in Regina</a></li><li><a href="https://tourismregina.com/lings-guide-to-hidden-gems/">Ling’s Guide to Hidden Gems in Regina</a></li><li><a href="https://tourismregina.com/local-coffee/">Local Coffee? Have You Bean?</a></li><li><a href="https://tourismregina.com/bussin-breweries/">Bussin’ Breweries</a></li><li><a href="https://tourismregina.com/regina-donuts/">Regina Donuts</a></li><li><a href="https://tourismregina.com/ice-cream-heaven/">Ice Cream Heaven</a></li><li><a href="https://tourismregina.com/family-eats-and-treats/">Family Eats and Treats</a></li></ul><a class="btn" href="https://tourismregina.com/eat-drink/">Find a place to eat</a></div></section>
+<section class="hood" id="explore"><div class="stack" aria-hidden="true"><img src="assets/legislature.jpg" alt=""><img src="assets/downtown.jpg" alt=""><img src="assets/cathedral-house.jpg" alt=""><img src="assets/warehouse.jpg" alt=""><img src="assets/north.jpg" alt=""><img src="assets/cafe.jpg" alt=""><img src="assets/east.jpg" alt=""></div><div class="hood-l"><h2>Neighbour<span class="bar">hoods</span></h2><ul><li><div class="ph rv"><img src="assets/legislature.jpg" alt="" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-trees"/></svg>Wascana Centre</h3><p>A landscaped park around a lake, with paved and natural paths and a marsh conservation area.</p><a class="link" href="https://tourismregina.com/explore/wascana/">Explore Wascana Centre</a></li><li><div class="ph rv"><img src="assets/downtown.jpg" alt="" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-building-2"/></svg>Downtown</h3><p>Shops, services, theatres and restaurants, plus southern Saskatchewan’s largest shopping mall.</p><a class="link" href="https://tourismregina.com/explore/downtown-2-2/">Explore Downtown</a></li><li><div class="ph rv"><img src="assets/cathedral-house.jpg" alt="" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-coffee"/></svg>Cathedral Village</h3><p>A walkable neighbourhood near downtown.</p><a class="link" href="https://tourismregina.com/explore/cathedral/">Explore Cathedral Village</a></li><li><div class="ph rv"><img src="assets/warehouse.jpg" alt="" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-warehouse"/></svg>Warehouse District</h3><p>Mostly local, independent shops, and the Dewdney Avenue nightlife strip.</p><a class="link" href="https://tourismregina.com/explore/warehouse/">Explore Warehouse District</a></li><li><div class="ph rv"><img src="assets/north.jpg" alt="" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-landmark"/></svg>North Regina</h3><p>Home to the RCMP Heritage Centre, Government House and the Floral Conservatory.</p><a class="link" href="https://tourismregina.com/explore/north-regina/">Explore North Regina</a></li><li><div class="ph rv"><img src="assets/cafe.jpg" alt="" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg>South Regina</h3><p>Boutique shopping, family activities and dining at a relaxed pace.</p><a class="link" href="https://tourismregina.com/explore/south-regina/">Explore South Regina</a></li><li><div class="ph rv"><img src="assets/east.jpg" alt="" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg>East Regina</h3><p>A day of shopping, dining and entertainment.</p><a class="link" href="https://tourismregina.com/explore/east-regina/">Explore East Regina</a></li></ul></div></section>
 
-<section class="blogs"><div class="wrap"><div class="head"><h2>Featured blogs</h2><a class="text-link" href="https://tourismregina.com/posts/">All stories</a></div><ul class="people"><li><a href="https://tourismregina.com/discover-shopping-in-regina/"><img src="assets/p-shopping.jpg" alt="" loading="lazy"><h3>Discover Holiday Shopping in Regina: Gifts, Traditions &amp; Local Stories</h3></a></li><li><a href="https://tourismregina.com/discover-sports-in-regina/"><img src="assets/p-sport.jpg" alt="" loading="lazy"><h3>More Than a Game: Discover Regina’s Passion for Sport</h3></a></li><li><a href="https://tourismregina.com/explore-downtown-regina/"><img src="assets/p-downtown.jpg" alt="" loading="lazy"><h3>Meet Downtown Regina: The Vibrant Core of Food, History, and Entertainment</h3></a></li><li><a href="https://tourismregina.com/posts/"><img src="assets/p-warehouse.jpg" alt="" loading="lazy"><h3>Meet the Warehouse District</h3></a></li><li><a href="https://tourismregina.com/posts/"><img src="assets/p-cathedral.jpg" alt="" loading="lazy"><h3>What Makes Cathedral Village Special? Start with the People.</h3></a></li></ul></div></section>
+<section class="food"><div class="wrap"><div class="head"><div><h2>Eat <span class="bar">+ Drink</span></h2><p>Restaurants, bars and food in Regina.</p></div><a class="btn" href="https://tourismregina.com/eat-drink/"><svg class="ic"><use href="#i-utensils"/></svg>Find a place to eat</a></div></div>
+<div class="belt"><ul><li style="--w:clamp(260px,29.2vw,420px);--r:3/2"><a href="https://tourismregina.com/regina-famous-food/"><div class="ph"><img src="assets/pasta.jpg" alt=""></div><span>Regina Famous food</span></a></li><li style="--w:clamp(167px,18.8vw,270px);--r:4/5"><a href="https://tourismregina.com/regina-donuts/"><div class="ph"><img src="assets/donut.jpg" alt=""></div><span>Regina donuts</span></a></li><li style="--w:clamp(266px,29.9vw,430px);--r:3/2"><a href="https://tourismregina.com/top-10-burgers-in-regina/"><div class="ph"><img src="assets/burger.jpg" alt=""></div><span>Burgers in Regina</span></a></li><li style="--w:clamp(161px,18.1vw,260px);--r:4/5"><a href="https://tourismregina.com/ice-cream-heaven/"><div class="ph"><img src="assets/cone.jpg" alt=""></div><span>Ice Cream Heaven</span></a></li><li style="--w:clamp(235px,26.4vw,380px);--r:4/3"><a href="https://tourismregina.com/local-coffee/"><div class="ph"><img src="assets/cafe.jpg" alt=""></div><span>Local coffee? Have you bean?</span></a></li><li style="--w:clamp(179px,20.1vw,290px);--r:4/5"><a href="https://tourismregina.com/family-eats-and-treats/"><div class="ph"><img src="assets/sundae.jpg" alt=""></div><span>Family eats and treats</span></a></li><li style="--w:clamp(266px,29.9vw,430px);--r:3/2"><a href="https://tourismregina.com/bussin-breweries/"><div class="ph"><img src="assets/family.jpg" alt=""></div><span>Bussin’ breweries</span></a></li></ul><ul aria-hidden="true"><li style="--w:clamp(260px,29.2vw,420px);--r:3/2"><a href="https://tourismregina.com/regina-famous-food/" tabindex="-1"><div class="ph"><img src="assets/pasta.jpg" alt=""></div><span>Regina Famous food</span></a></li><li style="--w:clamp(167px,18.8vw,270px);--r:4/5"><a href="https://tourismregina.com/regina-donuts/" tabindex="-1"><div class="ph"><img src="assets/donut.jpg" alt=""></div><span>Regina donuts</span></a></li><li style="--w:clamp(266px,29.9vw,430px);--r:3/2"><a href="https://tourismregina.com/top-10-burgers-in-regina/" tabindex="-1"><div class="ph"><img src="assets/burger.jpg" alt=""></div><span>Burgers in Regina</span></a></li><li style="--w:clamp(161px,18.1vw,260px);--r:4/5"><a href="https://tourismregina.com/ice-cream-heaven/" tabindex="-1"><div class="ph"><img src="assets/cone.jpg" alt=""></div><span>Ice Cream Heaven</span></a></li><li style="--w:clamp(235px,26.4vw,380px);--r:4/3"><a href="https://tourismregina.com/local-coffee/" tabindex="-1"><div class="ph"><img src="assets/cafe.jpg" alt=""></div><span>Local coffee? Have you bean?</span></a></li><li style="--w:clamp(179px,20.1vw,290px);--r:4/5"><a href="https://tourismregina.com/family-eats-and-treats/" tabindex="-1"><div class="ph"><img src="assets/sundae.jpg" alt=""></div><span>Family eats and treats</span></a></li><li style="--w:clamp(266px,29.9vw,430px);--r:3/2"><a href="https://tourismregina.com/bussin-breweries/" tabindex="-1"><div class="ph"><img src="assets/family.jpg" alt=""></div><span>Bussin’ breweries</span></a></li></ul></div></section>
 
-<section class="offers"><div class="promo"><h2>Regina Promo Card</h2><p>Use it at local attractions, restaurants, breweries, shops and hotels around the city.</p><div class="acts"><a class="btn gold" href="https://tourismregina.com/regina-promo-card/">Where to use your card</a><a class="text-link" href="https://www.getmybalance.com">Check card balance</a></div><img src="assets/promo-card.jpg" alt="Tourism Regina Promo Card" loading="lazy"></div>
-<div class="merch"><h2>Get 20% off Regina-inspired merchandise</h2><p>Sign up for the Tourism Regina newsletter and enjoy 20% off Tourism Regina and City of Regina merchandise this holiday season.</p><div class="acts"><a class="btn" href="#loop">Sign up for the discount</a><a class="text-link" href="https://tourismregina.com/merchandise/">Shop merchandise</a></div><div class="shots"><img src="assets/tee-clock.jpg" alt="Shirt printed with the downtown clock tower" loading="lazy"><img src="assets/tee-pizza.jpg" alt="White shirt with a Regina-style pizza graphic" loading="lazy"><img src="assets/cap.jpg" alt="Black cap with a pizza patch" loading="lazy"></div></div></section>
+<section class="shop"><div class="ph rv pair"><img src="assets/tee-pair.jpg" alt="Two people downtown in shirts printed with the clock tower" loading="lazy"></div>
+<div class="shop-t"><h2>Take a little Regina <span class="bar">home</span></h2><p>Sign up for the Tourism Regina newsletter and enjoy a discount on Tourism Regina and City of Regina merchandise this holiday season.</p>
+<div class="minis"><div class="ph rv"><img src="assets/tee-pizza.jpg" alt="White shirt with a Regina-style pizza" loading="lazy"></div><div class="ph rv"><img src="assets/puzzle.jpg" alt="Jigsaw puzzle of the downtown clock tower" loading="lazy"></div><div class="ph rv"><img src="assets/cap.jpg" alt="Cap with a pizza patch" loading="lazy"></div></div>
+<div class="acts"><a class="btn" href="#loop"><svg class="ic"><use href="#i-gift"/></svg>Get the discount</a><a class="link" href="https://tourismregina.com/merchandise/"><svg class="ic"><use href="#i-shopping-bag"/></svg>Shop merchandise</a></div></div></section>
 
-<section class="loop" id="loop"><div class="wrap"><div><h2>Stay in the loop</h2><p>Get Tourism Regina insider offers and deals in your inbox.</p></div>
-<form class="fields" id="signup"><label>First name<input required autocomplete="given-name"></label><label>Last name<input required autocomplete="family-name"></label><label class="full">Email address<input type="email" required autocomplete="email"></label><label class="full">Phone number (optional)<input type="tel" autocomplete="tel"></label>
-<fieldset class="checks full"><legend>How would you like to hear from us?</legend><label><input type="checkbox" checked>Email</label><label><input type="checkbox">Phone (SMS)</label></fieldset>
-<p class="fine full">By subscribing, I consent to the City of Regina’s Tourism branch storing and disclosing my personal information to its technical service provider for the purpose of marketing. You can unsubscribe at any time. Read the <a href="https://www.regina.ca/privacy">Privacy Policy</a>.</p>
-<div class="full"><button class="btn">Subscribe</button></div><p class="ok full" role="status"></p></form></div></section>
+<section class="wrap card-row"><div><h2>Regina <span class="bar">Promo Card</span></h2><p>Use it at local attractions, restaurants, breweries, shops and hotels around the city.</p><div class="acts"><a class="btn" href="https://tourismregina.com/regina-promo-card/"><svg class="ic"><use href="#i-credit-card"/></svg>Where to use your card</a><a class="link" href="https://www.getmybalance.com">Check card balance</a></div></div><div class="tilt"><img src="assets/promo-card.jpg" alt="Tourism Regina Promo Card" loading="lazy"></div></section>
 
-<section class="land"><div class="wrap"><h2>In the spirit of reconciliation</h2><p>We would like to acknowledge that the land on which we gather is Treaty 4 territory and the traditional territory of the Anihšinābēk, Nêhiyawak, Dakota, Lakota, and Nakota peoples, and the original home of the Métis/Michif Nation. We recognize that both Indigenous and Métis people are the spiritual and cultural keepers of their traditional lands and still to this day, continue to practice their values, languages, beliefs and knowledge.</p></div></section>
+<section class="loop" id="loop"><img data-px src="assets/lakepath.jpg" alt="" loading="lazy"><div class="wrap"><form id="signup"><h2>Stay in <span class="bar">the loop</span></h2><p class="full">Get Tourism Regina insider offers and deals in your inbox.</p><label>First name<input required autocomplete="given-name"></label><label>Last name<input required autocomplete="family-name"></label><label class="full">Email address<input type="email" required autocomplete="email"></label>
+<p class="fine full">By subscribing, I consent to the City of Regina’s Tourism branch storing and disclosing my personal information to its technical service provider for the purpose of marketing. You can unsubscribe at any time. Read the <a href="https://www.regina.ca/privacy">Privacy Policy</a>.</p><div class="full"><button class="btn"><svg class="ic"><use href="#i-mail"/></svg>Subscribe</button></div><p class="ok full" role="status"></p></form></div></section>
+
+<section class="land"><div class="wrap"><div><h2>In the spirit of reconciliation</h2><p>We would like to acknowledge that the land on which we gather is Treaty Four territory and the traditional territory of the Anihšinābēk, Nêhiyawak, Dakota, Lakota, and Nakota peoples, and the original home of the Métis/Michif Nation. We recognize that both Indigenous and Métis people are the spiritual and cultural keepers of their traditional lands and still to this day, continue to practice their values, languages, beliefs and knowledge.</p></div></div></section>
 </main>
-
-<footer><div class="wrap"><div class="foot">
-<div><img src="assets/logo-white.png" width="640" height="264" alt="Tourism Regina"><a href="mailto:tourism@regina.ca">tourism@regina.ca</a><br><a href="tel:+13067777000">306-777-7000</a></div>
-<div><h3>Learn more</h3><ul><li><a href="https://tourismregina.com/about/">About us</a></li><li><a href="https://tourismregina.com/industry/">Industry</a></li><li><a href="https://tourismregina.com/contact/">Contact us</a></li><li><a href="https://forecast7.com/en/50d45n104d62/regina/">Regina weather</a></li></ul></div>
-<div><h3>#SeeYQR</h3><ul><li><a href="https://www.instagram.com/tourism_yqr/">Instagram</a></li><li><a href="https://www.facebook.com/tourismyqr">Facebook</a></li><li><a href="https://www.tiktok.com/@tourism_yqr">TikTok</a></li><li><a href="https://www.linkedin.com/company/tourismregina/">LinkedIn</a></li><li><a href="https://twitter.com/tourism_yqr">X</a></li></ul></div>
-<div><h3>Government</h3><ul><li><a href="https://www.regina.ca/">City of Regina</a></li><li><a href="https://www.saskatchewan.ca/">Saskatchewan</a></li><li><a href="https://www.canada.ca/">Canada</a></li></ul></div>
-</div><div class="base"><span>© Tourism Regina 2026</span><ul><li><a href="https://tourismregina.com/posts/">News</a></li><li><a href="https://tourismregina.com/events/">Events</a></li><li><a href="https://tourismregina.com/terms-of-use/">Terms of use</a></li></ul></div></div></footer>
-
+<footer><div class="wrap"><div class="foot"><div><img src="assets/logo-white.png" width="640" height="264" alt="Tourism Regina"><div class="touch"><a href="tel:+13067777000" aria-label="Call Tourism Regina"><svg class="ic"><use href="#i-phone"/></svg></a><a href="mailto:tourism@regina.ca" aria-label="Email Tourism Regina"><svg class="ic"><use href="#i-mail"/></svg></a><a href="https://tourismregina.com/navigating/" aria-label="Navigating Regina"><svg class="ic"><use href="#i-map-pin"/></svg></a></div></div>
+<div><h3>Learn more</h3><ul><li><a href="https://tourismregina.com/about/">About us</a></li><li><a href="https://tourismregina.com/industry/">Industry</a></li><li><a href="https://tourismregina.com/contact/">Contact us</a></li></ul></div>
+<div><h3>#SeeYQR</h3><ul><li><a href="https://www.instagram.com/tourism_yqr/">Instagram</a></li><li><a href="https://www.facebook.com/tourismyqr">Facebook</a></li><li><a href="https://www.tiktok.com/@tourism_yqr">TikTok</a></li><li><a href="https://www.linkedin.com/company/tourismregina/">LinkedIn</a></li></ul></div>
+<div><h3>Government</h3><ul><li><a href="https://www.regina.ca/">City of Regina</a></li><li><a href="https://www.saskatchewan.ca/">Saskatchewan</a></li><li><a href="https://www.canada.ca/">Canada</a></li></ul></div></div>
+<div class="base"><span>© Tourism Regina</span><ul><li><a href="https://tourismregina.com/posts/">News</a></li><li><a href="https://tourismregina.com/events/">Events</a></li><li><a href="https://tourismregina.com/terms-of-use/">Terms of use</a></li></ul></div></div></footer>
 <script>
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const mb=$('.menu-btn'),nav=$('#nav');
-const menu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
-mb.onclick=()=>menu(!nav.classList.contains('open'));
-// today in Regina
-const t=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Regina',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-$$('.day').forEach(d=>d.classList.toggle('today',d.dataset.date===t));
-// map pins
-const note=$('.note');let last;
-const shut=()=>{note.hidden=true;$$('.pin').forEach(p=>p.setAttribute('aria-expanded',false))};
-$$('.pin').forEach(p=>p.onclick=()=>{const open=p.getAttribute('aria-expanded')==='true';shut();if(open)return;last=p;p.setAttribute('aria-expanded',true);$('h3',note).textContent=p.dataset.t;$('p',note).textContent=p.dataset.d;$('a',note).href=p.dataset.u;note.hidden=false;$('a',note).focus({preventScroll:true})});
-$('button',note).onclick=()=>{shut();last&&last.focus()};
-addEventListener('keydown',e=>{if(e.key==='Escape'){shut();menu(false)}});
-// things to do
-const li=$$('.ttd li');li.forEach(l=>['mouseenter','focusin'].forEach(e=>l.addEventListener(e,()=>{li.forEach(x=>x.classList.remove('on'));l.classList.add('on')})));
-// neighbourhoods
-const hs=$$('.hood');hs.forEach(h=>$('button',h).onclick=()=>hs.forEach(x=>{const on=x===h;x.classList.toggle('on',on);$('button',x).setAttribute('aria-expanded',on)}));
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* header + menu */
+const top_=$('.top'),mb=$('.menu-btn'),nav=$('#nav');
+const head=()=>{top_.classList.toggle('solid',scrollY>40||nav.classList.contains('open'));root.style.setProperty('--nt',top_.getBoundingClientRect().bottom+'px')};
+const menu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';head();setTimeout(head,380)};
+mb.onclick=()=>menu(!nav.classList.contains('open'));addEventListener('keydown',e=>e.key==='Escape'&&menu(false));matchMedia('(min-width:1181px)').addEventListener('change',()=>menu(false));
+/* homepage film: Tourism Regina's own YouTube video. The photo stays until it is really playing. */
+let film;const say=f=>film&&film.contentWindow.postMessage(JSON.stringify({event:'command',func:f,args:[]}),'*');
+if(!calm){film=document.createElement('iframe');const v='_f8CgcORf60';film.src='https://www.youtube.com/embed/'+v+'?autoplay=1&mute=1&loop=1&playlist='+v+'&controls=0&playsinline=1&rel=0&disablekb=1&iv_load_policy=3&enablejsapi=1'+(location.protocol.startsWith('http')?'&origin='+location.origin:'');
+film.allow='autoplay; encrypted-media';film.referrerPolicy='strict-origin-when-cross-origin';film.title='Tourism Regina homepage film';film.tabIndex=-1;film.setAttribute('aria-hidden','true');
+film.onload=()=>{let n=0;const k=setInterval(()=>{film.contentWindow.postMessage('{"event":"listening","id":"film"}','*');if(++n>20)clearInterval(k)},400)};$('.film-bg').append(film);
+addEventListener('message',e=>{if(e.source!==film.contentWindow)return;let d;try{d=JSON.parse(e.data)}catch{return}const s=d.event==='onStateChange'?d.info:d.info&&d.info.playerState;if(s===1&&!film.t)film.t=setTimeout(()=>film.classList.add('live'),3200);if(d.event==='onError'){clearTimeout(film.t);film.remove()}})}
+/* rotating word + pause */
+let paused=calm;const words=$$('.lock .b i');let wi=0;
+setInterval(()=>{if(paused||document.hidden)return;const o=words[wi];wi=(wi+1)%words.length;const n=words[wi];o.className='out';n.style.transition='none';n.className='';n.offsetWidth;n.style.transition='';n.className='on'},2600);
+const pz=$('.pz');const setP=p=>{paused=p;root.classList.toggle('paused',p);pz.setAttribute('aria-label',p?'Play motion':'Pause motion');say(p?'pauseVideo':'playVideo')};pz.onclick=()=>setP(!paused);
+/* reveals */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('h2').forEach(e=>io.observe(e));
+/* clipped photos report no area, so watch their parent */
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$(':scope>.rv',e.target).forEach((r,i)=>setTimeout(()=>r.classList.add('in'),i*130));io2.unobserve(e.target)}}),{threshold:.08});
+[...new Set($$('.rv').map(r=>r.parentElement))].forEach(e=>io2.observe(e));
+/* parallax */
+const px=$$('[data-px]');let tk;const move=()=>{tk=0;head();if(calm||paused)return;px.forEach(i=>{const r=i.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const p=(r.top+r.height/2-innerHeight/2)/(innerHeight/2+r.height/2);i.style.transform=`translateY(${(-p*r.height*.1).toFixed(1)}px)`}})};
+addEventListener('scroll',()=>{tk=tk||requestAnimationFrame(move)},{passive:true});addEventListener('resize',move);move();
+/* events rail: arrows and drag */
+const rail=$('.rail');$$('.arr').forEach(b=>b.onclick=()=>rail.scrollBy({left:b.dataset.d*rail.clientWidth*.7,behavior:calm?'auto':'smooth'}));
+let sx=null,sl;rail.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'){sx=e.clientX;sl=rail.scrollLeft}});addEventListener('pointermove',e=>{if(sx===null)return;const d=e.clientX-sx;if(Math.abs(d)>5)rail.classList.add('drag');rail.scrollLeft=sl-d});addEventListener('pointerup',()=>{sx=null;setTimeout(()=>rail.classList.remove('drag'))});
+/* films */
+const scr=$('.screen'),rb=$$('.reel button');
+const pick=(b,go)=>{rb.forEach(x=>x.setAttribute('aria-current',x===b));const i=$('img',b);
+if(go){const f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+b.dataset.v+'?autoplay=1&rel=0&playsinline=1';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=b.dataset.t;scr.replaceChildren(f);if(!paused)say('pauseVideo')}
+else{scr.innerHTML='<img alt=""><button class="play" type="button"><span class="pl"><svg class="ic"><use href="#i-play"/></svg></span><strong></strong></button>';$('img',scr).src=i.src;$('strong',scr).textContent=b.dataset.t;$('.play',scr).onclick=()=>pick(b,true)}};
+rb.forEach(b=>b.onclick=()=>{pick(b,true);if(innerWidth<900)scr.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})});pick(rb[0]);
+/* neighbourhoods */
+const hs=$$('.hood-l li'),st=$$('.stack img');let cur=-1;const hio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const k=hs.indexOf(e.target);if(k===cur)return;cur=k;hs.forEach((h,i)=>h.classList.toggle('on',i===k));st.forEach((s,i)=>{s.style.zIndex=i===k?2:s.classList.contains('on')?1:0});const old=st.filter((s,i)=>s.classList.contains('on')&&i!==k);st[k].classList.add('on');setTimeout(()=>old.forEach(s=>s!==st[cur]&&s.classList.remove('on')),950)}),{rootMargin:'-45% 0px -45% 0px'});hs.forEach(h=>hio.observe(h));st[0].classList.add('on');hs[0].classList.add('on');
+/* promo card */
+const tl=$('.tilt'),tc=$('img',tl);if(!calm){tl.onpointermove=e=>{const r=tl.getBoundingClientRect();tc.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*22}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*18}deg)`};tl.onpointerleave=()=>tc.style.transform=''}
 $('#signup').onsubmit=e=>{e.preventDefault();$('.ok').textContent='Design preview: this form is not connected yet.'};
-</script>
-</body></html>
+</script></body></html>
